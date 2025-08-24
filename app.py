@@ -147,14 +147,7 @@ with gr.Blocks() as app:
         """Enter text, choose a voice and emotion, and generate audio. 
         The text will be checked for appropriateness before generation. 
         Use it as much as you want.
-        
-        
-        **Like & follow** for more AI projects:
-
-        
-        • Instagram: [@nihal_gazi_io](https://www.instagram.com/nihal_gazi_io/) 
-        • X.com: [@NihalGazi_](https://x.com/NihalGazi_?t=f9UtAv005GppiIIXFEWMSQ&s=09)
-        • Discord: nihal_gazi_io"""
+       
     )
 
     with gr.Row():
